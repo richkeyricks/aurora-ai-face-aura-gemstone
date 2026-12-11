@@ -11,3 +11,4 @@
 - Seasonal lucky stone collections
 - Builder notes on turning rituals into AI products
 - Community discussions on gemstone culture and AI product design
+- Profile pin and community launch
