@@ -1,0 +1,4 @@
+{
+  "generating_cycle": ["wood", "fire", "earth", "metal", "water", "wood"],
+  "controlling_cycle": {"wood": "earth", "earth": "water", "water": "fire", "fire": "metal", "metal": "wood"}
+}

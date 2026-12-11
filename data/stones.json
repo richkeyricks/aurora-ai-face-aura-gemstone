@@ -1,0 +1,7 @@
+[
+  {"name": "Green Jade", "element": "wood", "color": "emerald green", "mood": "Growth, calm, new beginnings"},
+  {"name": "Ruby", "element": "fire", "color": "deep red", "mood": "Energy, courage, visibility"},
+  {"name": "Citrine", "element": "earth", "color": "golden amber", "mood": "Stability, patience, steady fortune"},
+  {"name": "Moonstone", "element": "metal", "color": "silver white", "mood": "Clarity, focus, clean decisions"},
+  {"name": "Sapphire", "element": "water", "color": "midnight blue", "mood": "Intuition, flow, quiet depth"}
+]

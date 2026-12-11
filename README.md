@@ -227,18 +227,16 @@ aurora-ai-face-aura-gemstone/
 |-- CONTRIBUTING.md            How to join the discussion
 |-- SECURITY.md                Security note
 |-- assets/                    Logo, banners, app screens, five elements
-|-- docs/
-|   |-- architecture.md        Five layer system architecture
-|   |-- five-elements.md       Wu Xing stones and cycles
-|   |-- face-geometry.md       Mathematics of a face
-|   |-- product-story.md       Why this ritual works
-|   |-- faq.md                 Questions people ask
-|   `-- roadmap.md             What ships next
-|-- examples/
-|   |-- sample-reading.json    One complete reading result
-|   `-- element-matrix.csv     Elements, stones, moods, cycles
-|-- demo/
-|   `-- index.html             Interactive five elements demo
+|-- docs/                      Architecture, elements, geometry, story, FAQ, roadmap
+|-- design/                    Brand, color palette, logo story
+|-- research/                  Mian xiang, gemstone culture, feng shui
+|-- guides/                    Builder guide and launch checklist
+|-- media/                     Video and press kit
+|-- data/                      Stones and elements as JSON
+|-- examples/                  Sample reading and element matrix
+|-- demo/                      Interactive five elements demo
+|-- i18n/                      Indonesian and English summaries
+|-- community/                 Discussion guide
 `-- .github/ISSUE_TEMPLATE/    Documentation and idea templates
 ```
 
