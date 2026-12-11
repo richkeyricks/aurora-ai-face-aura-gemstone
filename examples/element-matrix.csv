@@ -1,0 +1,6 @@
+element,stone,color,mood,generates,controls
+wood,Green Jade,emerald green,"Growth, calm, new beginnings",fire,earth
+fire,Ruby,deep red,"Energy, courage, visibility",earth,metal
+earth,Citrine,golden amber,"Stability, patience, steady fortune",metal,water
+metal,Moonstone,silver white,"Clarity, focus, clean decisions",water,wood
+water,Sapphire,midnight blue,"Intuition, flow, quiet depth",wood,fire

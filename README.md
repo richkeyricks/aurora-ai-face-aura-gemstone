@@ -1,27 +1,39 @@
+![AURORA AI horizontal banner, face scan, element result, lucky gemstone](assets/aurora-app-screens.webp)
+
 <p align="center">
-  <img src="assets/aurora-ai-logo.webp" alt="AURORA AI logo, emerald jade gemstone with a face profile in golden aura rings" width="220">
+  <img src="assets/aurora-ai-logo.webp" alt="AURORA AI logo" width="170">
 </p>
 
 <h1 align="center">AURORA AI</h1>
 
 <p align="center"><strong>Face Aura Reading and Gemstone Oracle App by RichKeyRick</strong></p>
 
+<p align="center"><em>A face is a field of signals. A gemstone is light, trapped in crystal. AURORA AI reads the first and matches it to the second.</em></p>
+
 <p align="center">Scan your face. Discover your element. Find the gemstone that matches your aura today.</p>
 
 <p align="center">
-  <a href="https://github.com/richkeyricks/aurora-ai-face-aura-gemstone"><img src="https://img.shields.io/github/stars/richkeyricks/aurora-ai-face-aura-gemstone?style=for-the-badge&color=0e7a4f" alt="GitHub stars"></a>
-  <a href="https://github.com/richkeyricks/aurora-ai-face-aura-gemstone/forks"><img src="https://img.shields.io/github/forks/richkeyricks/aurora-ai-face-aura-gemstone?style=for-the-badge&color=b8860b" alt="GitHub forks"></a>
-  <a href="https://richkeyrick.com"><img src="https://img.shields.io/badge/Built_by-RichKeyRick-0b1f17?style=for-the-badge" alt="Built by RichKeyRick"></a>
+  <a href="https://github.com/richkeyricks/aurora-ai-face-aura-gemstone"><img src="https://img.shields.io/github/stars/richkeyricks/aurora-ai-face-aura-gemstone?style=for-the-badge&color=0e7a4f&label=Stars" alt="GitHub stars"></a>
+  <a href="https://github.com/richkeyricks/aurora-ai-face-aura-gemstone/forks"><img src="https://img.shields.io/github/forks/richkeyricks/aurora-ai-face-aura-gemstone?style=for-the-badge&color=b8860b&label=Forks" alt="GitHub forks"></a>
+  <a href="https://github.com/richkeyricks/aurora-ai-face-aura-gemstone/releases"><img src="https://img.shields.io/github/v/release/richkeyricks/aurora-ai-face-aura-gemstone?style=for-the-badge&color=0b1f17&label=Release" alt="Latest release"></a>
+  <a href="https://richkeyrick.com"><img src="https://img.shields.io/badge/Built_by-RichKeyRick-0e7a4f?style=for-the-badge" alt="Built by RichKeyRick"></a>
 </p>
 
 <p align="center">
-  <a href="https://github.com/richkeyricks/aurora-ai-face-aura-gemstone"><strong>Star this Repo</strong></a> ·
-  <a href="https://github.com/richkeyricks"><strong>Follow RichKeyRick</strong></a> ·
-  <a href="https://richkeyrick.com"><strong>Build Your Own AI App</strong></a> ·
-  <a href="https://www.youtube.com/@richkeyrick"><strong>YouTube</strong></a>
+  <a href="https://github.com/richkeyricks/aurora-ai-face-aura-gemstone"><img src="https://img.shields.io/badge/%E2%AD%90_Star_this_Repo-0e7a4f?style=for-the-badge" alt="Star this repo"></a>
+  <a href="https://github.com/richkeyricks"><img src="https://img.shields.io/badge/Follow_RichKeyRick-b8860b?style=for-the-badge" alt="Follow RichKeyRick"></a>
+  <a href="https://richkeyrick.com"><img src="https://img.shields.io/badge/Build_Your_Own_AI_App-0b1f17?style=for-the-badge" alt="Build your own AI app"></a>
+  <a href="https://www.youtube.com/@richkeyrick"><img src="https://img.shields.io/badge/YouTube-1a1a1a?style=for-the-badge" alt="YouTube"></a>
 </p>
 
-![FW JADE jade gemstone with golden aura rings](assets/fw-jade-banner.webp)
+<p align="center">
+  <img src="https://img.shields.io/badge/PWA-Installable-0e7a4f?style=flat-square" alt="PWA">
+  <img src="https://img.shields.io/badge/Computer_Vision-Face_Analysis-b8860b?style=flat-square" alt="Computer vision">
+  <img src="https://img.shields.io/badge/Voice_AI-Conversation-0b1f17?style=flat-square" alt="Voice AI">
+  <img src="https://img.shields.io/badge/Five_Elements-Wu_Xing-14532d?style=flat-square" alt="Five elements">
+  <img src="https://img.shields.io/badge/Bilingual-ID_EN-7c5c10?style=flat-square" alt="Bilingual">
+  <img src="https://img.shields.io/badge/Commerce-Ready-0e7a4f?style=flat-square" alt="Commerce ready">
+</p>
 
 ## What is AURORA AI?
 
@@ -29,14 +41,175 @@ AURORA AI is a consumer AI app experience built by RichKeyRick for a jade and ge
 
 This repository is the public showcase. The production code stays closed, the same way a studio shows the finished jewel without handing over the workshop.
 
-## The experience
+![FW JADE jade gemstone with golden aura rings](assets/fw-jade-banner.webp)
 
-1. **Face and aura scan.** One big touch control starts the reading. No menus to learn first.
-2. **Your element, your stone.** The reading ends with a gemstone matched to your element, presented like a luxury object, emerald and gold on deep black.
-3. **Lucky stone of the day.** A daily reason to come back and share the result.
-4. **Ask Aurora.** Voice or text questions about aura, stones, feng shui, love, protection, career, and prosperity as cultural themes.
-5. **Two moods, one app.** A sleek one-touch interface for most people, and an explorer interface with cards and search for people who like to browse.
-6. **Made for the phone.** Installable PWA experience, bilingual Indonesian and English interface.
+## The experience in 30 seconds
+
+| Step | What happens | Why people share it |
+|---|---|---|
+| 1. Scan | One big touch control starts the face and aura reading | No menus, no learning curve |
+| 2. Discover | Your element is revealed with a luxury emerald and gold result | It feels personal, like a reading made only for you |
+| 3. Match | A gemstone is matched to your element and aura today | A beautiful object people want to screenshot |
+| 4. Ask | Voice or text questions about aura, stones, and feng shui | The conversation keeps going after the result |
+| 5. Return | A new lucky stone of the day, every day | A daily ritual with a daily reason to open the app |
+
+## A human moment, not just an algorithm
+
+![A woman with jade earrings smiling while AURORA AI scans her face with golden aura rings](assets/aurora-woman-natural-wide.webp)
+
+<p align="center"><em>She came for a gemstone. She stayed because the reading felt like it knew her.</em></p>
+
+That smile is the product. Behind it sits landmark geometry, five elements reasoning, and a gemstone catalog. In front of it sits a person who feels seen in thirty seconds. RichKeyRick builds both sides of that moment: the machine that computes, and the feeling that makes people come back tomorrow.
+
+## Watch AURORA AI in action
+
+[![Watch AURA AI Powered by FW JADE on YouTube](https://img.youtube.com/vi/0FJOl8nMEg4/maxresdefault.jpg)](https://www.youtube.com/watch?v=0FJOl8nMEg4)
+
+<p align="center">
+  <a href="https://www.youtube.com/watch?v=0FJOl8nMEg4"><img src="https://img.shields.io/badge/%E2%96%B6_Watch_the_Video-0e7a4f?style=for-the-badge" alt="Watch the video"></a>
+</p>
+
+In the video, RichKeyRick walks through how FW JADE uses AI to lift sales, and how the same SaaS AI pattern can be built for B2B and B2C businesses.
+
+## System architecture
+
+```mermaid
+flowchart TB
+    subgraph Client["Client layer, installable PWA"]
+        CAM["Camera and face capture"]
+        UI1["One-touch sleek interface"]
+        UI2["Explorer cards and search"]
+        VOICE["Voice input and speech output"]
+        CACHE["Service worker offline cache"]
+    end
+    subgraph Perception["Perception layer"]
+        FACE["Face landmark geometry"]
+        RATIO["Facial proportion ratios"]
+        SYM["Symmetry and balance scoring"]
+        AURA["Aura color field mapping"]
+    end
+    subgraph Knowledge["Knowledge layer"]
+        MIAN["Mian xiang face reading tradition"]
+        WUXING["Wu Xing five elements graph"]
+        FENG["Feng shui guidance rules"]
+        GEMS["Gemstone catalog and matching matrix"]
+    end
+    subgraph Intelligence["Intelligence layer"]
+        ORACLE["AURORA oracle reasoning"]
+        CHAT["Conversational follow-up"]
+        DAILY["Lucky stone of the day engine"]
+        SHARE["Share card generator"]
+    end
+    subgraph Platform["Platform layer"]
+        AUTH["User accounts and history"]
+        PAY["Payment gateway"]
+        DB["Database and storage"]
+        ANALYTICS["Product analytics loop"]
+    end
+    CAM --> FACE --> RATIO --> SYM --> AURA
+    AURA --> ORACLE
+    MIAN --> ORACLE
+    WUXING --> ORACLE
+    FENG --> ORACLE
+    GEMS --> ORACLE
+    ORACLE --> UI1
+    ORACLE --> UI2
+    ORACLE --> DAILY --> SHARE
+    VOICE <--> CHAT <--> ORACLE
+    UI1 --> AUTH --> DB
+    UI2 --> PAY --> DB
+    CACHE --- UI1
+    DB --> ANALYTICS --> ORACLE
+```
+
+## Reading sequence
+
+```mermaid
+sequenceDiagram
+    actor User
+    participant App as AURORA App
+    participant Vision as Vision Layer
+    participant Oracle as Oracle Engine
+    participant Catalog as Gemstone Catalog
+    User->>App: Open app, one touch scan
+    App->>Vision: Capture face frame
+    Vision->>Vision: Landmarks, ratios, symmetry
+    Vision->>Oracle: Aura feature vector
+    Oracle->>Oracle: Element inference, Wu Xing balance
+    Oracle->>Catalog: Query matching stones
+    Catalog-->>Oracle: Ranked gemstone candidates
+    Oracle-->>App: Reading, element, lucky stone
+    App-->>User: Luxury result card
+    User->>App: Ask by voice or text
+    App->>Oracle: Follow-up question with context
+    Oracle-->>User: Conversational answer
+    App-->>User: Tomorrow, a new lucky stone
+```
+
+## Five elements, five stones
+
+![Five element gemstones, jade, ruby, citrine, moonstone, and sapphire](assets/aurora-five-elements.webp)
+
+```mermaid
+flowchart LR
+    WOOD["Wood, green jade"] -->|feeds| FIRE["Fire, ruby"]
+    FIRE -->|creates| EARTH["Earth, citrine"]
+    EARTH -->|bears| METAL["Metal, moonstone"]
+    METAL -->|carries| WATER["Water, sapphire"]
+    WATER -->|nourishes| WOOD
+    WOOD -.->|controls| EARTH
+    EARTH -.->|controls| WATER
+    WATER -.->|controls| FIRE
+    FIRE -.->|controls| METAL
+    METAL -.->|controls| WOOD
+```
+
+| Element | Stone | Color field | Mood of the reading |
+|---|---|---|---|
+| Wood | Green jade | Emerald green | Growth, calm, new beginnings |
+| Fire | Ruby | Deep red | Energy, courage, visibility |
+| Earth | Citrine | Golden amber | Stability, patience, steady fortune |
+| Metal | Moonstone | Silver white | Clarity, focus, clean decisions |
+| Water | Sapphire | Midnight blue | Intuition, flow, quiet depth |
+
+## The mathematics of a face
+
+A face can be described as geometry before it is described as destiny. Landmark points form ratios, ratios form balance, and balance is what the eye reads as harmony. The golden ratio, phi, appears wherever proportion feels right:
+
+$$\varphi = \frac{1 + \sqrt{5}}{2} \approx 1.618$$
+
+AURORA AI uses that language of proportion as its stage: facial thirds, symmetry deviation, and feature spacing become an aura feature vector, and the vector is matched against the five elements graph. The output is a cultural reading presented with scientific stagecraft, honest about what it is: entertainment and tradition, computed beautifully.
+
+| Signal | Geometric meaning | Reading output |
+|---|---|---|
+| Facial thirds ratio | Forehead, midface, jaw proportion | Life stage balance |
+| Symmetry deviation | Left and right landmark distance | Harmony score |
+| Feature spacing | Eyes, nose, mouth relative positions | Character emphasis |
+| Color field | Skin tone and light response | Aura color family |
+| Element vector | Five element weighted balance | Dominant element and stone |
+
+## Technology matrix
+
+| Layer | Technology pattern | Purpose |
+|---|---|---|
+| Client | Installable PWA, service worker | App feel without app store friction |
+| Interface | Dual mode UI, one-touch and explorer | Beginners and browsers both served |
+| Vision | Camera capture, landmark geometry | Face signal extraction |
+| Intelligence | Oracle reasoning, conversational AI | Reading and follow-up dialogue |
+| Voice | Speech input and output | Hands-free questions |
+| Knowledge | Mian xiang, Wu Xing, feng shui rules | Cultural depth behind every answer |
+| Commerce | Catalog, payment gateway | From reading to real gemstone |
+| Data | Accounts, history, analytics loop | Daily return and product learning |
+| Language | Indonesian and English | Local heart, global reach |
+| Design | Emerald, gold, deep black | Luxury object presentation |
+
+## Built like a product, not a demo
+
+- **Two moods, one app.** A sleek one-touch interface for most people, and an explorer interface with cards and search for people who like to browse.
+- **Made for the phone.** Installable PWA experience with a bilingual Indonesian and English interface.
+- **Voice first follow-up.** Ask about love, protection, career, and prosperity as cultural themes, by voice or text.
+- **Luxury presentation.** Emerald, gold, and deep black, because a gemstone result should look like a gemstone.
+- **Daily loop.** Lucky stone of the day turns a one-time curiosity into a habit.
 
 ## The idea behind it
 
@@ -44,9 +217,44 @@ Face reading, known as mian xiang, and the five elements are centuries old in Ch
 
 That is the pattern RichKeyRick builds with: take a ritual people already love, remove every step of friction, and present the result like a premium product.
 
-## Honest note
+## Inside this repository
 
-AURORA AI is an entertainment and cultural experience. It is not a medical diagnosis, not financial advice, and it does not promise wealth, healing, or luck. The fun is in the ritual, the story, and the stone.
+```text
+aurora-ai-face-aura-gemstone/
+|-- README.md                  This showcase
+|-- LICENSE                    Showcase copyright
+|-- CHANGELOG.md               Release history
+|-- CONTRIBUTING.md            How to join the discussion
+|-- SECURITY.md                Security note
+|-- assets/                    Logo, banners, app screens, five elements
+|-- docs/
+|   |-- architecture.md        Five layer system architecture
+|   |-- five-elements.md       Wu Xing stones and cycles
+|   |-- face-geometry.md       Mathematics of a face
+|   |-- product-story.md       Why this ritual works
+|   |-- faq.md                 Questions people ask
+|   `-- roadmap.md             What ships next
+|-- examples/
+|   |-- sample-reading.json    One complete reading result
+|   `-- element-matrix.csv     Elements, stones, moods, cycles
+|-- demo/
+|   `-- index.html             Interactive five elements demo
+`-- .github/ISSUE_TEMPLATE/    Documentation and idea templates
+```
+
+## Questions people ask
+
+**Is this a real app or a concept?**
+A real consumer app experience built for a jade and gemstone brand. This repo is its public showcase, so the production code is not included.
+
+**What does the reading actually claim?**
+Entertainment and culture. It is not a medical diagnosis, not financial advice, and it does not promise wealth, healing, or luck. The fun is in the ritual, the story, and the stone.
+
+**Can RichKeyRick build something like this for my brand?**
+Yes. Rituals, catalogs, expertise, and community habits can all become an AI experience people open every day. Start at https://richkeyrick.com
+
+**Why star this repo?**
+It tells RichKeyRick which builds to showcase next, and it helps other builders find the pattern.
 
 ## Want an app like this for your brand?
 

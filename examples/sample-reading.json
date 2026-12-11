@@ -1,0 +1,20 @@
+{
+  "reading_id": "sample-001",
+  "language": "en",
+  "dominant_element": "wood",
+  "supporting_element": "water",
+  "missing_element": "metal",
+  "aura_color_family": "emerald green",
+  "harmony_score": 0.87,
+  "lucky_stone_today": {
+    "name": "Green Jade",
+    "element": "wood",
+    "mood": "Growth, calm, new beginnings"
+  },
+  "follow_up_prompts": [
+    "What stone matches my career energy today?",
+    "How do I balance wood with metal?",
+    "Tell me the story of jade in feng shui"
+  ],
+  "disclaimer": "Entertainment and cultural experience. Not medical or financial advice."
+}
