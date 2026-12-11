@@ -224,6 +224,24 @@ Face reading, known as mian xiang, and the five elements are centuries old in Ch
 
 That is the pattern RichKeyRick builds with: take a ritual people already love, remove every step of friction, and present the result like a premium product.
 
+## Try the demo in 3 steps
+
+1. Open [demo/index.html](demo/index.html) in any browser.
+2. Pick the element you feel today: Wood, Fire, Earth, Metal, or Water.
+3. See your matching gemstone, its mood, and its place in the Wu Xing cycle.
+
+No account, no camera, no install. A tiny taste of the pattern.
+
+## Old way versus AURORA AI way
+
+| | Old way | AURORA AI way |
+|---|---|---|
+| Finding your stone | Guess, or ask a seller | Face geometry matched to five elements |
+| The result | A product on a shelf | A personal reading with your aura color |
+| Tomorrow | Nothing changes | A new lucky stone of the day |
+| Questions | Search and hope | Ask by voice or text, with context |
+| Future | A vague wish | A future self photo, a success window, and stages |
+
 ## Inside this repository
 
 ```text
@@ -258,6 +276,9 @@ Entertainment and culture. It is not a medical diagnosis, not financial advice, 
 **Can RichKeyRick build something like this for my brand?**
 Yes. Rituals, catalogs, expertise, and community habits can all become an AI experience people open every day. Start at https://richkeyrick.com
 
+**Can it really show my future and predict success?**
+It shows a future self portrait, estimates a success window from completed stages, and gives the stages that must be done. The mechanism is behavioral: target, daily action, compounding. Full note in [docs/future-success.md](docs/future-success.md).
+
 **Why star this repo?**
 It tells RichKeyRick which builds to showcase next, and it helps other builders find the pattern.
 
@@ -268,6 +289,7 @@ RichKeyRick builds AI consumer apps, audio tools, and automation systems for bra
 - Website: https://richkeyrick.com
 - YouTube: https://www.youtube.com/@richkeyrick
 - GitHub: https://github.com/richkeyricks
+- WhatsApp Channel: https://whatsapp.com/channel/0029VaPZaBaAe5VowZ1sRs2e, follow for new builds
 
 Star this repo if the idea made you curious, and follow RichKeyRick for the next build.
 
