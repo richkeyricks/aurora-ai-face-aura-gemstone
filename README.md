@@ -71,6 +71,16 @@ That smile is the product. Behind it sits landmark geometry, five elements reaso
 
 In the video, RichKeyRick walks through how FW JADE uses AI to lift sales, and how the same SaaS AI pattern can be built for B2B and B2C businesses.
 
+## Future self, success path, and the time it takes
+
+![Future self portrait, a confident businesswoman with jade earrings](assets/aurora-future-self.webp)
+
+AURORA AI goes one step further than a reading. It shows a **future self photo**, estimates **when success becomes reachable**, and gives the **exact stages that must be done** to get there. The prediction can come true for a simple reason: the stages change behavior, and behavior is what the future is made of.
+
+The mathematics is compounding, $A = P(1+r)^n$, small daily gains repeated until they dominate. The physics is trajectory, $x(t) = x_0 + v_0 t + \frac{1}{2} a t^2$, where constant acceleration beats occasional effort because time is squared. The probability is Bayesian, updated every week from real completed stages, so the success window is a living estimate, never a fortune told once.
+
+Stages: define the future self, decompose the goal, one daily action with no zero days, weekly review, environment design, and identity lock. Full research note: [docs/future-success.md](docs/future-success.md)
+
 ## System architecture
 
 ```mermaid
