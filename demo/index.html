@@ -4,16 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>AURORA AI, Five Elements Demo by RichKeyRick</title>
-<style>
-body{margin:0;font-family:Georgia,serif;background:#06231a;color:#f5eeda;text-align:center;padding:40px 16px}
-h1{color:#d4af37;letter-spacing:4px}
-.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:28px 0}
-button{border:1px solid #d4af37;background:transparent;color:#f5eeda;padding:14px 22px;border-radius:999px;font-size:17px;cursor:pointer}
-button:hover{background:#0e7a4f}
-#stone{font-size:44px;color:#7ee2b8;margin:18px 0 6px}
-#mood{font-style:italic;opacity:.9}
-a{color:#d4af37}
-</style>
+<link rel="stylesheet" href="style.css">
 </head>
 <body>
 <h1>AURORA AI</h1>
@@ -22,20 +13,6 @@ a{color:#d4af37}
 <div id="stone">Green Jade</div>
 <div id="mood">Wood. Growth, calm, new beginnings.</div>
 <p><a href="https://richkeyrick.com">Built by RichKeyRick</a></p>
-<script>
-const data={
-Wood:["Green Jade","Growth, calm, new beginnings. Feeds Fire, controls Earth."],
-Fire:["Ruby","Energy, courage, visibility. Creates Earth, controls Metal."],
-Earth:["Citrine","Stability, patience, steady fortune. Bears Metal, controls Water."],
-Metal:["Moonstone","Clarity, focus, clean decisions. Carries Water, controls Wood."],
-Water:["Sapphire","Intuition, flow, quiet depth. Nourishes Wood, controls Fire."]};
-const row=document.getElementById('row');
-Object.keys(data).forEach(k=>{
-  const b=document.createElement('button');b.textContent=k;
-  b.onclick=()=>{document.getElementById('stone').textContent=data[k][0];
-    document.getElementById('mood').textContent=k+'. '+data[k][1];};
-  row.appendChild(b);
-});
-</script>
+<script src="app.js"></script>
 </body>
 </html>

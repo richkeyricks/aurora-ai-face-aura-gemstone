@@ -1,0 +1,8 @@
+body{margin:0;font-family:Georgia,serif;background:#06231a;color:#f5eeda;text-align:center;padding:40px 16px}
+h1{color:#d4af37;letter-spacing:4px}
+.row{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin:28px 0}
+button{border:1px solid #d4af37;background:transparent;color:#f5eeda;padding:14px 22px;border-radius:999px;font-size:17px;cursor:pointer}
+button:hover{background:#0e7a4f}
+#stone{font-size:44px;color:#7ee2b8;margin:18px 0 6px}
+#mood{font-style:italic;opacity:.9}
+a{color:#d4af37}
