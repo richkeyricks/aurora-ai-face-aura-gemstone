@@ -85,50 +85,47 @@ Stages: define the future self, decompose the goal, one daily action with no zer
 
 ```mermaid
 flowchart TB
-    subgraph Client["Client layer, installable PWA"]
-        CAM["Camera and face capture"]
-        UI1["One-touch sleek interface"]
-        UI2["Explorer cards and search"]
-        VOICE["Voice input and speech output"]
-        CACHE["Service worker offline cache"]
+    subgraph Client
+        CAM[Camera face capture]
+        UI[One touch interface]
+        VOICE[Voice input output]
+        CACHE[Offline cache]
     end
-    subgraph Perception["Perception layer"]
-        FACE["Face landmark geometry"]
-        RATIO["Facial proportion ratios"]
-        SYM["Symmetry and balance scoring"]
-        AURA["Aura color field mapping"]
+    subgraph Perception
+        FACE[Face landmarks]
+        RATIO[Proportion ratios]
+        SYM[Symmetry scoring]
+        AURA[Aura color mapping]
     end
-    subgraph Knowledge["Knowledge layer"]
-        MIAN["Mian xiang face reading tradition"]
-        WUXING["Wu Xing five elements graph"]
-        FENG["Feng shui guidance rules"]
-        GEMS["Gemstone catalog and matching matrix"]
+    subgraph Knowledge
+        MIAN[Mian xiang tradition]
+        WUXING[Wu Xing graph]
+        FENG[Feng shui guidance]
+        GEMS[Gemstone catalog]
     end
-    subgraph Intelligence["Intelligence layer"]
-        ORACLE["AURORA oracle reasoning"]
-        CHAT["Conversational follow-up"]
-        DAILY["Lucky stone of the day engine"]
-        SHARE["Share card generator"]
+    subgraph Intelligence
+        ORACLE[Oracle reasoning]
+        CHAT[Conversation]
+        DAILY[Lucky stone daily]
+        SHARE[Share cards]
     end
-    subgraph Platform["Platform layer"]
-        AUTH["User accounts and history"]
-        PAY["Payment gateway"]
-        DB["Database and storage"]
-        ANALYTICS["Product analytics loop"]
+    subgraph Platform
+        AUTH[Accounts history]
+        PAY[Payments]
+        DB[Database storage]
+        ANALYTICS[Analytics loop]
     end
-    CAM --> FACE --> RATIO --> SYM --> AURA
-    AURA --> ORACLE
+    CAM --> FACE --> RATIO --> SYM --> AURA --> ORACLE
     MIAN --> ORACLE
     WUXING --> ORACLE
     FENG --> ORACLE
     GEMS --> ORACLE
-    ORACLE --> UI1
-    ORACLE --> UI2
+    ORACLE --> UI
     ORACLE --> DAILY --> SHARE
-    VOICE <--> CHAT <--> ORACLE
-    UI1 --> AUTH --> DB
-    UI2 --> PAY --> DB
-    CACHE --- UI1
+    VOICE --> CHAT --> ORACLE
+    UI --> AUTH --> DB
+    UI --> PAY --> DB
+    CACHE --> UI
     DB --> ANALYTICS --> ORACLE
 ```
 
@@ -162,10 +159,10 @@ sequenceDiagram
 
 ```mermaid
 flowchart LR
-    WOOD["Wood, green jade"] -->|feeds| FIRE["Fire, ruby"]
-    FIRE -->|creates| EARTH["Earth, citrine"]
-    EARTH -->|bears| METAL["Metal, moonstone"]
-    METAL -->|carries| WATER["Water, sapphire"]
+    WOOD[Wood green jade] -->|feeds| FIRE[Fire ruby]
+    FIRE -->|creates| EARTH[Earth citrine]
+    EARTH -->|bears| METAL[Metal moonstone]
+    METAL -->|carries| WATER[Water sapphire]
     WATER -->|nourishes| WOOD
     WOOD -.->|controls| EARTH
     EARTH -.->|controls| WATER
